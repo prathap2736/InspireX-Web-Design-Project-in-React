@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: sans-serif;
+}
+
+:root {
+  --black-color: #000000;
+  --pink-color: #F092CB;
+  --dark-grey: #303030;
+}
+
+/* Navbar base */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Left title, right links */
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  position: relative;
+  z-index: 1000;
+}
+
+.proj-name {
+  color: var(--black-color);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Right side container */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Desktop Links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-size: 18px;
+}
+
+.nav-links li a {
+  color: var(--dark-grey);
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: var(--pink-color);
+}
+
+/* Mobile Icon */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+  color: var(--dark-grey);
+}
+
+/* Mobile Dropdown */
+.mobile-menu {
+  position: absolute;
+  top: 55px;
+  right: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-menu li a {
+  color: var(--dark-grey);
+  font-size: 16px;
+}
+
+.mobile-menu li a:hover {
+  color: var(--pink-color);
+}
+
+/* ================== Responsive ================== */
+@media screen and (max-width: 700px) {
+  .nav-links {
+    display: none; /* Hide desktop links */
+  }
+
+  .menu-icon {
+    display: block; /* Show hamburger menu */
+  }
+
+  .proj-name {
+    font-size: 18px;
+  }
+}

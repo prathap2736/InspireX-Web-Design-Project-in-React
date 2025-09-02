@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: sans-serif;
+}
+
+:root {
+  /* ============ css colors ======== */
+  --black-color: #000000;
+  --pink-color: #F092CB;
+  --dark-grey: #303030;
+  --blue-violet: #6155A6;
+  --soft-purple: #6155A6;
+}
+.fifth-container {
+    height: 50vh;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+}
+
+.title-content {
+    width: 50%;
+}
+
+.head-fifth {
+    font-size: 30px;
+    color: var(--pink-color);
+    padding: 6px 0px;
+}
+
+.para-fifth {
+    color: var(--dark-grey);
+    line-height: 24px;
+}
+
+.icons-social {
+    padding: 10px 0;
+}
+
+.icons-social i {
+    padding: 0px 5px;
+    color: #303030;
+}
+
+.cc-email,
+.cc-phone,
+.link-title {
+    font-size: 14px;
+    color: var(--dark-grey);
+    padding: 10px 0px;
+}
+
+.links {
+    padding: 10px 30px;
+    font-size: 14px;
+    color: var(--dark-grey);
+}
+
+@media (max-width: 992px) {
+    .fifth-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .title-content {
+        width: 100%;
+    }
+}

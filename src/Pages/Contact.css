@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+}
+
+:root {
+    /* ============ css colors ======== */
+    --black-color: #000000;
+    --pink-color: #F092CB;
+    --dark-grey: #303030;
+    --blue-violet: #6155A6;
+    --soft-purple: #6155A6;
+}
+.contact-container {
+    padding: 55px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90vh;
+}
+.contact-container h1{
+    font-size: 37px;
+    color: var(--dark-grey);
+}
+.contact-container h4 {
+    padding-top: 7px;
+    font-size: 20px;
+    color: #767070;
+}
+.contact-container h5 {
+    padding-top: 4px;
+    font-size: 20px;
+    color: var(--soft-purple);
+}
+.form {
+    padding: 30px 0;
+}
+.contact-container h3 {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--dark-grey);
+    margin-bottom: 28px;
+    color: var(--dark-grey);
+}
+.contact-container button {
+    padding: 14px 28px;
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 14px;
+}

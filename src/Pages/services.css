@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+}
+
+:root {
+    /* ============ css colors ======== */
+    --black-color: #000000;
+    --pink-color: #F092CB;
+    --dark-grey: #303030;
+    --blue-violet: #6155A6;
+    --soft-purple: #6155A6;
+}
+
+/* ========== container 1 ============ */
+.ser-container1 {
+    padding: 25px 14px 10px 55px;
+    height: 90vh;
+    text-align: center;
+}
+
+.ser-container1 h1 {
+    font-size: 40px;
+    color: var(--dark-grey);
+}
+
+.ser-container1 h2 {
+    font-size: 40px;
+    color: var(--dark-grey);
+}
+
+.service-para1 {
+    font-size: 16px;
+    color: var(--dark-grey);
+    padding-top: 10px;
+    letter-spacing: 0.5px;
+}
+
+.service-para {
+    font-size: 16px;
+    color: var(--dark-grey);
+    padding-top: 5px;
+    letter-spacing: 0.5px;
+}
+
+.btn-ser {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #ffff;
+    border-radius: 20px;
+}
+
+.services-img {
+    height: 450px;
+    width: 500px;
+    position: relative;
+    top: -40px;
+}
+
+/* =========== container 2 ========== */
+.ser-container2 {
+    height: 80vh;
+    padding: 40px 100px 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.ser-container2 h1 {
+    font-size: 40px;
+    color: var(--dark-grey);
+}
+
+.ser-container2 h6 {
+    color: var(--blue-violet);
+    font-size: 15px;
+    padding: 12px 0;
+}
+
+.service-para2 {
+    width: 80%;
+    line-height: 24px;
+    color: var(--dark-grey);
+}
+
+.img-ser-container img {
+    position: relative;
+    top: 50px;
+    width: 550px;
+}
+
+.btn-mor {
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #ffff;
+    padding: 10px 25px;
+    border-radius: 20px;
+}
+
+/* ========== container 3 ========== */
+.ser-container3 {
+    height: 80vh;
+    padding: 40px 100px 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-ser2-container img {
+    width: 550px;
+}
+
+.ser-content2 h1 {
+    font-size: 40px;
+    color: var(--dark-grey);
+}
+
+.ser-content2 h6 {
+    color: var(--blue-violet);
+    font-size: 15px;
+    padding: 12px 0;
+}
+
+.service-para3 {
+    width: 80%;
+    line-height: 24px;
+    color: var(--dark-grey);
+}
+
+/* ======= container 4 ======== */
+.ser-container4 {
+    height: 80vh;
+    padding: 40px 100px 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-ser3-container img {
+    width: 550px;
+    position: relative;
+    top: 50px;
+}
+
+.ser-content3 h1 {
+    font-size: 40px;
+    color: var(--dark-grey);
+}
+
+.ser-content3 h6 {
+    color: var(--blue-violet);
+    font-size: 15px;
+    padding: 12px 0;
+}
+
+.service-para4 {
+    width: 80%;
+    line-height: 24px;
+    color: var(--dark-grey);
+}
+
+
+/* ======== Responsive Breakpoints ======== */
+
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+    .ser-container2,
+    .ser-container3,
+    .ser-container4 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service-para2,
+    .service-para3,
+    .service-para4 {
+        width: 100%;
+    }
+}
+
+/* Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+    .ser-container1 {
+        padding: 20px;
+    }
+
+    .services-img {
+        width: 80%;
+    }
+}
+
+/* Small Mobiles (≤ 480px) */
+@media (max-width: 480px) {
+    h1, h2 {
+        font-size: 22px !important;
+    }
+
+    .service-para1,
+    .service-para,
+    .service-para2,
+    .service-para3,
+    .service-para4 {
+        font-size: 13px;
+    }
+
+    .btn-ser, .btn-mor {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+/* Extra Small (≤ 250px) */
+@media (max-width: 250px) {
+    h1, h2 {
+        font-size: 16px !important;
+    }
+
+    .btn-ser, .btn-mor {
+        padding: 6px 12px;
+        font-size: 11px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}

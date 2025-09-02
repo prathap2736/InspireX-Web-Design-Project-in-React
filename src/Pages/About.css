@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+}
+
+:root {
+    /* ============ css colors ======== */
+    --black-color: #000000;
+    --pink-color: #F092CB;
+    --dark-grey: #303030;
+    --blue-violet: #6155A6;
+    --soft-purple: #6155A6;
+}
+/* ========= about-container1 =========== */
+.about-container1 {
+    padding: 25px 14px 10px 55px;
+    height: 90vh;
+    text-align: center;
+}
+.about-container1 h1 {
+    font-size: 37px;
+    color: var(--dark-grey);
+}
+.about-container1 p {
+    padding: 10px 20%;
+    columns: var(--dark-grey);
+    line-height: 24px;
+}
+.pink-about {
+    color: var(--pink-color);
+}
+.about-container1 img {
+    height: 470px;
+    position: relative;
+    top: -50px;
+}
+.about-container1 button {
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #ffff;
+    border-radius: 20px;
+    padding: 14px 24px;
+    font-size: 14px;
+    position: relative;
+    left: -22%;
+    top: 20px;
+}
+/* =========== 2 container =========== */
+.about-container2 {
+    padding: 25px 10%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-content2 h1 {
+    font-size: 37px;
+}
+.about-content2 .about-para1 {
+    width: 70%;
+    padding: 14px 0;
+    line-height: 24px;
+}
+.about-content2 .about-para2 {
+    width: 70%;
+    padding: 14px 0;
+    line-height: 24px;
+}
+.about-img img {
+    height: 400px;
+    position: relative;
+    top: 50px;
+    right: 70px;
+}
+.about-content2 button {
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 20px;
+}
+
+/* ========== 3 container ============== */
+.about-container3 {
+    padding: 25px 10%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.about-content3 h1 {
+    font-size: 37px;
+}
+.about-content3 .about-para1 {
+    width: 70%;
+    padding: 14px 0;
+    line-height: 24px;
+}
+.about-content3 .about-para2 {
+    width: 70%;
+    padding: 14px 0;
+    line-height: 24px;
+}
+.about-img2 img {
+    height: 400px;
+    position: relative;
+    top: -50px;
+}
+.about-content3 button {
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 20px;
+}
+
+/* =========== 4 container ========== */
+.about-container4 {
+    height: 30vh;
+    text-align: center;
+    padding: 10% 20%;
+}
+.about-container4 h1 {
+    font-size: 37px;
+}
+.about-container4 button {
+    border: none;
+    outline: none;
+    background-color: var(--pink-color);
+    color: #fff;
+    border-radius: 20px;
+    padding: 14px 22px;
+    font-size: 14px;
+    margin-top: 14px;
+}
